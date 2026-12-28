@@ -385,9 +385,10 @@ The Constitution may only be amended with a simple majority vote in the Senate, 
 The Constitution shall be initially ratified with the following procedure.
 
 1. The Constitution shall come into effect **immediately**, but **provisionally**.
-2. A Constitutional Committee (CC) composed of the Founder \[PLACEHOLDER\] and other people the Founder appoints, of not less than 7 members, shall be created.
+2. A Constitutional Committee (CC) composed of I, <span style="color:#f00">*\[PLACEHOLDER\]*</span> and other people I appoint, of not less than 7 members, shall be created.
 3. The CC shall discuss the terms of the Constitution and propose amendments to it that shall be either accepted or denied by the Founder along with a majority vote by the committee. Amendments made in this stage of ratification shall have immediate effect and must be reflected as soon as possible.
 4. When the time comes that 75% of the appointed members of the CC are in favor of the Constitution, the Founder shall declare the ratification. From that declaration, the Constitution takes final effect, any approved amendments become permanent, and the ordinary amendment process of §71 becomes exclusively applicable.
+5. **Change of Ratification Procedures** - These procedures can be changed at any time by <span style="color:#f00">*\[PLACEHOLDER\]*</span> during the process at any time of deliberation.
 
 ## §73. Transitiory Provisions
 1.  a. **Temporary Presidency** - I, <span style="color:#f00">*\[PLACEHOLDER\]*</span>, to ensure stability in the first days of the Republic, notwithstanding ¶6 §31, **shall become President**, until ratification. 
