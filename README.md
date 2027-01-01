@@ -44,9 +44,11 @@ The **Judiciary** is appointed by the President & confirmed by the Senate. It is
 The Supreme Court, composed of **7 Justices** is the final court of appeal, able to hear Judicial Reviews that bindingly interpret the laws and the Constitution.
 
 ## E - The Guardian
-The **Guardian** is in charge of owning the critical infrastructure of the Democratic Repo. They have little authority to act by themselves (see §59 of the Constitution).
+The **Guardian** is in charge of owning the critical infrastructure and archives of the Democratic Repo. They have little authority to act by themselves (see §59 of the Constitution), except for powers given by the Senate.
 
 ## F - Passing of Law
 The body that passes laws in the Democratic Repo is the Senate. Bills (law that hasn't been passed) are introduced to the Senate by being proposed by a Senator or by petition from the public. The Senate then votes on the bills and if a majority votes in their favour, the bills are sent to the President to sign. If the President instead vetoes, the Senate can choose to override the President with a 2/3 vote and enact the bill without the President's approval.
 
 Constitutional amendments follow the same process except instead of being signed by the President, they are sent to a public referendum that needs 2/3 support to pass.
+
+# IV - Important Historical Events

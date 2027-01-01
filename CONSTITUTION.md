@@ -5,7 +5,7 @@
 **WE, THE PEOPLE of the Democratic Github Repo** do ratify this Constitution in order to create a repository governed by the rules of democratic and fair governance, ensuring the rights & freedoms given to the people by the people, for the people.
 
 ## §2. Credits
-by \[PLACEHOLDER\]
+written initially by the 1st Guardian and National Founder <span style="color: #f00">*\[PLACEHOLDER\]*</span>
 
 Inspiration taken from the Constitution of the Republic of SimDemocracy.
 
@@ -39,8 +39,7 @@ Inspiration taken from the Constitution of the Republic of SimDemocracy.
 §51. Platforms & Territories -
 §52. The Repository -
 §53. Branches of the Repository -
-§54. Other National Territory -
-§55. Colonies -
+§54. Other National Territory; Autonomy -
 §59. The Guardian
 
 **Article VI: Bill of Rights**
@@ -57,7 +56,7 @@ Inspiration taken from the Constitution of the Republic of SimDemocracy.
 
 **Article VII: Final Provisions**
 §71. Amendment Process -
-§72. Terms of Ratification -
+§72. Procedures of Ratification -
 §73. Transitiory Provisions
 
 **Article VIII: Appendix**
@@ -67,9 +66,9 @@ Inspiration taken from the Constitution of the Republic of SimDemocracy.
 §84. Procedure of Presidential Succession -
 §85. Incapacity Defined -
 §86. Resignation from Prohibited Role -
-§87. Provisions on Public Votes
-
-**Signatures of Ratifiers**
+§87. Provisions on Public Votes -
+§88. Honoring the National Founder -
+§89. Signatures of Ratifiers
 
 # Article I: Initial Provisions
 ## §11. Characteristics of Our Nation
@@ -232,7 +231,7 @@ in English: The Republic, For the Public, With the Public, From the Public.
 1. **Platforms** - A platform shall be a website, server, forum, or other piece of software on which the Democratic Repo holds an official presence.
 2. **Territory** - A platform where members of the Repo communicate or interact with each other in an organized way is known as a territory. Platforms where the Democratic Repo maintains a presence simply to advertise or record-keep shall not be considered territories.
 3. **ToS** - The Repository shall hold an **obligation** to comply with all rules of the platforms it operates on. 
-4. **Declaration of National Territory** - The Senate may declare a platform National Territory with a 2/3 vote.
+4. **Declaration of National Territory** - The Senate may declare a platform a territory with a 2/3 vote. This vote may be challenged by an appellant court if the territory does not follow the guidelines of ¶2 of this section.
 
 ## §52. The Repository
 1. **Generally** - The [Repository](https://github.com/PLACEHOLDER-12345/democratic-repo) shall be the central hub of the Democratic Repo, serving as the primary platform for collaboration, communication, and governance.
@@ -244,39 +243,41 @@ in English: The Republic, For the Public, With the Public, From the Public.
 1. **Generally** - The Repository shall consist of various branches established by law, each serving a specific purpose and function within the Democratic Repo.
 2. **Main/Master** - The Main/Master branch shall serve as the primary branch of the Repository, containing the most up-to-date and stable version of the democracy. Copies of any document, law or file in the Main/Master branch shall be considered the official version of such document, law or file.
 
-## §54. Other National Territory
+## §54. Other National Territory; Autonomy
+**GENERAL NATIONAL TERRITORIES**
 1. **Generally** - Alongside the Repository shall exist other National Territories (NTs), and shall be considered extensions of the main repository. NTs shall be governed by the provisions of this Constitution and any legislation passed by the Senate.
 2. **Citizenship** - Anyone who maintains a presence in any NT shall *also* be considered a citizen of the Democratic Repo, with rights and responsibilities established in this Constitution and any subsequent legislation passed by the Senate.
 
-## §55. Colonies
-1. **Generally** - Alongside the NTs shall exist colonies (CTs), which shall be territories other than the NTs, and shall be considered extensions of the main repository. CTs shall be governed by the provisions of this Constitution and any legislation passed by the Senate.
-2. **Membership** - A citizen of the Democratic Repo may retain membership in any number of colonies.
-3. **Autonomy** - The Senate may grant a colony autonomy of governance, including -
+**AUTONOMOUS NATIONAL TERRITORIES**
 
-    a. Creation of laws applying only within the colony. The Senate, at its own discretion, may put additional restrictions on the legislative authority of a colony.
+3. **Generally** - There shall be a special kind of NT, called an Autonomous National Territory (ANT). These territories are granted by the Senate **autonomy of governance**, including -
+
+    a. Creation of laws applying only within the ANT. The Senate, at its own discretion, may put additional restrictions on the legislative authority of a ANT.
 
     b. Enforcement of their own laws,
 
     c. Operating its own judiciary, and
 
-        i. If a colony has its own inferior courts, the inferior courts of the core territories shall not have jurisdiction over the colony, unless otherwise specified.
+        i. If an ANT has its own inferior courts, the inferior courts of the core territories shall not have jurisdiction over the ANT, unless otherwise specified.
 
-        ii. The Supreme Court retains final appellate jurisdiction over decisions made by colonial courts.
+        ii. The Supreme Court retains final appellate jurisdiction over decisions made by ANT courts.
 
-    d. Editing or nullifying statutes passed by the Senate. The Senate of the Democratic Repo, at its own discretion, may list statutes that a colony may alter and/or which ones it cannot.
+    d. Editing or nullifying statutes passed by the Senate. The Senate of the Democratic Repo, at its own discretion, may list statutes that an ANT may alter and/or which ones it cannot.
 
-4. **Right to Autonomy** - Colonies, in order to act autonomously, must pass a charter agreed to by a simple majority vote of both the Senate of SimDemocracy and a referendum of the colony’s membership. A charter must outline the colony's structure of government, and how it plans to use the powers granted by the Senate.
-5. **Rights** - Colonies must guarantee the basic rights of their members, as established in the Bill of Rights outlined in this document. Where strictly necessary, they may adapt the Bill of Rights to comply with platform restrictions established via ¶3 §51 and its subsections.
-6. **Revocation** - A colony’s charter may only be revoked via a two-thirds (⅔) majority of the Senate of SimDemocracy.
+4. **Creation of ANTs** - For an NT to be autonomous and become an ANT, it must pass a charter agreed to by a simple majority vote of both the Senate of SimDemocracy and a referendum of the ANT's membership. This charter must outline the ANT's structure of government, and how it plans to use the powers granted to it by the Senate.
+5. **Rights** - ANTs must guarantee the basic rights of their members, as established in the Bill of Rights outlined in this document. Where strictly necessary, they may adapt the Bill of Rights to comply with platform restrictions established via ¶2 §51.
+6. **Revocation** - An ANT's charter may only be revoked via a 2/3 majority vote of the Senate.
 
 ## §59. The Guardian
 
 1. **Generally** - The Guardian shall hold **OMNIPOTENT POWER** in the Repository & other NTs. The Senate may also give the Guardian omnipotent power over CTs.
-2. **Restriction** - The Guardian may not use this power except for either -
+2. **Restriction** - The Guardian may not use this power except for -
 
-    a. Guaranteeing the continuity of the Repository and other NTs, enforcing ToS of the Repository & NTs, granting/revoking mod status & performing other minutiae in accordance with legislation & executive orders, or
+    a. Guaranteeing the continuity of the Repository and other NTs, enforcing ToS of the Repository & NTs, granting/revoking mod status & performing other minutiae in accordance with legislation & executive orders; 
 
-    b. Using powers granted to it by the Senate.
+    b. Performing archival duties for the government and other important institutions; or
+
+    c. Using powers granted to it by the Senate.
 
 # Article VI: Bill of Rights
 
@@ -381,21 +382,21 @@ The enumeration of certain rights in the Bill of Rights shall not be construed t
 ## §71. Amendment Process
 The Constitution may only be amended with a simple majority vote in the Senate, followed by a public referendum which shall have to pass with a 2/3 majority vote in favor of the amendment, except when a provision details different amendment requirements.
 
-## §72. Terms of Ratification
-The Constitution shall be initially ratified with the following procedure.
+## §72. Procedure of Ratification
+The Constitution shall be initially ratified with the following procedures.
 
 1. The Constitution shall come into effect **immediately**, but **provisionally**.
-2. A Constitutional Committee (CC) composed of I, <span style="color:#f00">*\[PLACEHOLDER\]*</span> and other people I appoint, of not less than 7 members, shall be created.
-3. The CC shall discuss the terms of the Constitution and propose amendments to it that shall be either accepted or denied by the Founder along with a majority vote by the committee. Amendments made in this stage of ratification shall have immediate effect and must be reflected as soon as possible.
+2. A Constitutional Committee (CC) composed of <span style="color:#f00">I, Guardian and National Founder *\[PLACEHOLDER\]*</span> and other people <span style="color:#f00">I</span> appoint, of not less than 7 members, shall be created.
+3. The CC shall discuss the terms of the Constitution and propose amendments to it that shall be either accepted or denied by the Founder; the decision may be challenged with a 2/3 majority vote by the CC. Amendments made in this stage of ratification have **immediate effect** and must be reflected **ASAP**.
 4. When the time comes that 75% of the appointed members of the CC are in favor of the Constitution, the Founder shall declare the ratification. From that declaration, the Constitution takes final effect, any approved amendments become permanent, and the ordinary amendment process of §71 becomes exclusively applicable.
-5. **Change of Ratification Procedures** - These procedures can be changed at any time by <span style="color:#f00">*\[PLACEHOLDER\]*</span> during the process at any time of deliberation.
+5. **Change of Ratification Procedures** - These procedures can be changed at any time by <span style="color:#f00">*\[PLACEHOLDER\]*</span> during the process at any time of deliberation. This vote may **also be challenged** with a 2/3 majority vote by the CC.
 
 ## §73. Transitiory Provisions
-1.  a. **Temporary Presidency** - I, <span style="color:#f00">*\[PLACEHOLDER\]*</span>, to ensure stability in the first days of the Republic, notwithstanding ¶6 §31, **shall become President**, until ratification. 
+1.  a. **Temporary Presidency** - <span style="color:#f00">I, *\[PLACEHOLDER\]*</span>, to ensure stability in the first days of the Republic, notwithstanding ¶6 §31, **shall become President**, until ratification. 
 
-    b. **Absence of Institutions** - The Senate shall be nonexistent. I, <span style="color:#f00">*\[PLACEHOLDER\]*</span>, shall handle **minor** criminal cases until ratification; major cases may get appealed to the Supreme Court.
+    b. **Absence of Institutions** - The Senate shall be nonexistent. <span style="color:#f00">I</span> shall judge handle **minor** criminal cases until ratification; major cases may get appealed to the Supreme Court.
 
-2. **First Elections** - On the start of the calendar month after the month of ratification, the Senate and Presidency shall be elected for the first time. I shall stay President until the election is complete. <br> <span style="font-size: 18px; color:#f00"><b>VOTE FOR ME PLEASE! Either for Senate or for Presidency VOTE FOR ME!</b></span>
+2. **First Elections** - On the start of the calendar month after the month of ratification, the Senate and Presidency shall be elected for the first time. <span style="color:#f00">I</span> shall stay President until the election is complete. <br> <span style="font-size: 18px; color:#f00"><b>VOTE FOR ME PLEASE! Either for Senate or for Presidency VOTE FOR ME!</b></span>
 
 # Article VIII: Appendix
 ## §81. Election Method for the Senate
@@ -466,8 +467,26 @@ Any citizen, elected or appointed, to an office while serving in any other offic
 
     c. Other votes granted this exception by the Senate with a simple majority.
 
-# Signatures of Ratifiers
+## §88. Honoring the National Founder
+1. **Generally** - Notwithstanding §62 of the Bill of Rights, **let it be known that** whenever any official government document in the Democratic Repo, mentions <span style="color: #f00">I, Guardian and National Founder *\[PLACEHOLDER\]*</span>, the following applies -
 
-The following people of the Constitutional Committee, have read the Constitution, and hereby ratify it according to the provisions and intentions of the Preamble.
+    a. My name must be colored <span style="color:#f00">red</span>, if possible, and
+    
+    b. <span style="color: #f00">I</span> must be titled "*National Founder and Guardian*" in **all instances**, along with my other optional titles.
 
-<span style="color: #f00"> ***GUARDIAN & FOUNDER** \[PLACEHOLDER\]* </span>
+    c. This requirement is removed for pronouns whose antecedent is <span style="color:#f00">me</span>, which in this case, shall follow the procedures of ¶2.
+
+    d. <span style="color: #f00">I</span> am aware that this might look a little **too** <span style="color:#f00">*\[PLACEHOLDER\]*</span>-ist, but -
+
+        i. it's merely a typography thing, and
+
+        ii. respect your National Founder!
+
+2. **Pronouns whose antecedent is the National Founder** - Also notwithstanding §62 of the Bill of Rights, **let it be known that** whenever any official government document in the Democratic Repo contains a pronoun whose antecedent is <span style="color: #f00">me</span>, the pronoun must be highlighted red, if technically possible.
+3. **Punishment for Failure of Red** - Failure to comply with this section shall be remedied through correction of the affected document in my personal archival, and the ability to provoke a crashout from the <span style="color: #f00">National Founder and Guardian</span>, which shall carry no legal penalty.
+
+## §89. Signatures of Ratifiers
+
+The following people of the Constitutional Committee, **swornly**, have read the Constitution, and hereby ratify it according to the provisions and intentions of the Preamble.
+
+<span style="color: #f00"> ***GUARDIAN & NATIONAL FOUNDER** \[PLACEHOLDER\]* </span>
