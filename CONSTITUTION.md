@@ -146,9 +146,9 @@ in English: The Republic, For the Public, With the Public, From the Public.
 4. **Exclusive Roles** - The Vice President may not concurrently be President, a Senator, Judge, nor Justice.
 
 ## §33. The Cabinet and Ministries
-1. **Generally** - There shall exist a Cabinet composed of the President, Vice President, and other Executive Officers as established by law. The Cabinet shall be responsible for the administration of the Executive Branch and the implementation of laws passed by the Senate.
-2. **Executive Officers** - Executive Officers shall be the heads of **Ministries**, created by legislation or by Presidential decree. They shall wield executive authority over the Ministry they lead, behind only the authority of the President and the Vice President.
-3. **Exclusive Roles** - Executive Officers may not concurrently be President, Vice President, a Senator, Judge, nor Justice.
+1. **Generally** - There shall exist a Cabinet composed of the President, Vice President, and other Ministers as established by law. The Cabinet shall be responsible for the administration of the Executive Branch and the implementation of laws passed by the Senate.
+2. **Ministers** - Ministers shall be the heads of **Ministries**, created by legislation or by Presidential decree. They shall wield executive authority over the Ministry they lead, behind only the authority of the President and the Vice President.
+3. **Exclusive Roles** - Ministers may not concurrently be President, Vice President, a Senator, Judge, nor Justice.
 4. **Executive Orders** - Members of the executive may issue written orders - Executive Orders - which those with lower authority are compelled to obey. No executive official may issue an order contradicting an order by a higher authority, nor issue an order to an official they do not wield authority over.
     
     a. Executive Orders are binding on said subordinates until stricken by an official of equal or higher authority, regardless of whether the employee who wrote them was replaced.
